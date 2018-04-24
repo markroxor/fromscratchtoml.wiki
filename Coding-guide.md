@@ -37,6 +37,6 @@ will lead you to a death penalty.
         h2 = cvxopt.matrix(ch.ones(self.n).numpy().astype(np.double) * self.C)
         h = cvxopt.matrix([[h1, h2]])
 ```
-
+* Line limit is set to 80.
 * Possession or consumption of `print` statements is strictly prohibited in the repository premises.
 * Use loggers wherever necessary with _[correct level of logging only](https://docs.python.org/2/library/logging.html#logging-levels)_
