@@ -1,7 +1,7 @@
-**By committing to this repository, you promise to abide by the below mentioned strict set of rules**
+***By committing to this repository, you promise to abide by the below mentioned strict set of rules***
 
 
-
+**Coding Style**
 * Since the name of our library is long. It is recommended to call the desired functions at import.
 Eg. 
 ```python
@@ -37,6 +37,13 @@ will lead you to death penalty.
             The multivariate distribution generated from mean and covariance matrix.
 
 ```
+
+**Documentation**
+* While implementing a `feature request` make sure to report your findings and citations at the [wiki page](https://github.com/jellAIfish/fromscratchtoml/wiki) like [this](https://github.com/jellAIfish/fromscratchtoml/wiki/SVM).
+* Only - informative links to some **intuitive** blogs or YouTube videos are welcomed.
+* Posting Wikipedia links will lead to death penalty.
+
+ 
 **Commit messages**
 * Commit messages should not include the name of file and commits should not be too often.
 * Break the feature into sub-features and commit per sub-feature.
