@@ -7,11 +7,11 @@ Eg.
 ```python
     from fromscratchtoml.models import svm
 ```
-* Use of direct imports -
+* Use of direct imports will lead to death penalty.-
 ```python
     from x import *
 ```
-will lead you to death penalty.  
+  
 * We are going to use our custom indentation methods. As shown below - 
 ```python
    expected_projection = ch.Tensor([5.2845, 2.8847, 3.8985, 2.4527, 4.2714,
