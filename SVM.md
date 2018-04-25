@@ -5,3 +5,4 @@ http://goelhardik.github.io/2016/11/28/svm-cvxopt/
 https://courses.csail.mit.edu/6.867/wiki/images/a/a7/Qp-cvxopt.pdf  
 http://luthuli.cs.uiuc.edu/~daf/courses/optimization/Papers/smoTR.pdf
 We see that the RBF kernel is formed by taking an infinite sum over polynomial kernels.
+http://jonchar.net/notebooks/SVM/
