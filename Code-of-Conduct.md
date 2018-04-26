@@ -42,6 +42,7 @@ Eg.
 * While implementing a `feature request` make sure to report your findings and citations at the [wiki page](https://github.com/jellAIfish/fromscratchtoml/wiki) like [this](https://github.com/jellAIfish/fromscratchtoml/wiki/SVM).
 * Only - informative links to some **intuitive** blogs or YouTube videos are welcomed.
 * Posting Wikipedia links will lead to death penalty.
+* Every ML implementation should have a notebook associated explaining each block of code pushed. Including the relevant equations and logic. Check this awesome [notebook](http://nbviewer.jupyter.org/github/apex51/SVM/blob/master/note/SVM%20and%20SMO.ipynb).
 
  
 **Commit messages**
@@ -50,5 +51,5 @@ Eg.
 * Refrain from using the tempting command - `git add .`
 
 **Organization**
-* To get a member invite from the organisation - implement at least one medium-good feature.
+* To get a member invite from the organisation - implement at least one medium-good difficulty feature.
 * MIA or Missing In Action for over a month will lead to debarment from the organisation.
