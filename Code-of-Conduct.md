@@ -43,7 +43,7 @@ Eg.
 * Only - informative links to some **intuitive** blogs or YouTube videos are welcomed.
 * Posting Wikipedia links will lead to death penalty.
 * Every ML implementation should have a notebook associated explaining each block of code pushed. Including the relevant equations and logic. Check this awesome [notebook](http://nbviewer.jupyter.org/github/apex51/SVM/blob/master/note/SVM%20and%20SMO.ipynb).
-* For using mathematical formulas in markdown, check [this](https://oeis.org/wiki/List_of_LaTeX_mathematical_symbols)
+* For using mathematical formulas in markdown, check [this.](https://oeis.org/wiki/List_of_LaTeX_mathematical_symbols)
 
  
 **Commit messages**
