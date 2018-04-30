@@ -1,4 +1,4 @@
 # Omega
 *An intuitive machine learning library.*
 
-TODO
+https://www.pydoc.io/pypi/fromscratchtoml-0.0.1/index.html
