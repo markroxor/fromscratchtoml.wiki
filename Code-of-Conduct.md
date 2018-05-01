@@ -50,7 +50,3 @@ Eg.
 * Commit messages should not include the name of file and commits should not be too often.
 * Break the feature into sub-features and commit per sub-feature.
 * Refrain from using the tempting command - `git add .`
-
-**Organization**
-* To get a member invite from the organisation - implement at least one medium-good difficulty feature.
-* MIA or Missing In Action for over two weeks will lead to debarment from the organisation.
