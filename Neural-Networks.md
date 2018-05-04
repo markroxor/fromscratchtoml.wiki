@@ -1,0 +1,28 @@
+Our workflow should be like that of Keras and not like the present one -
+
+Here is the `Sequential` model:
+
+```python
+from keras.models import Sequential
+
+model = Sequential()
+```
+
+Stacking layers is as easy as `.add()`:
+
+```python
+from keras.layers import Dense
+
+model.add(Dense(units=64, activation='relu', input_dim=100))
+model.add(Dense(units=10, activation='softmax'))
+```
+
+Once your model looks good, configure its learning process with `.compile()`:
+
+```python
+model.compile(loss='categorical_crossentropy',
+              optimizer='sgd',
+              metrics=['accuracy'])
+```
+
+(taken from its readme)
