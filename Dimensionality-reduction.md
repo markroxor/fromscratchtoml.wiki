@@ -4,4 +4,5 @@ https://alyssaq.github.io/2015/singular-value-decomposition-visualisation/
 https://stats.stackexchange.com/questions/314046/why-does-andrew-ng-prefer-to-use-svd-and-not-eig-of-covariance-matrix-to-do-pca          
 https://fenix.tecnico.ulisboa.pt/downloadFile/3779576344458/singular-value-decomposition-fast-track-tutorial.pdf                                http://www.d.umn.edu/~mhampton/m4326svd_example.pdf      
 http://web.mit.edu/be.400/www/SVD/Singular_Value_Decomposition.htm                
-https://stackoverflow.com/questions/36566844/pca-projecting-and-reconstruction-in-scikit                  
+https://stackoverflow.com/questions/36566844/pca-projecting-and-reconstruction-in-scikit          
+http://www.cs.otago.ac.nz/cosc453/student_tutorials/principal_components.pdf                                
