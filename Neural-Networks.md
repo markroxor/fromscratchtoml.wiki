@@ -26,3 +26,6 @@ model.compile(loss='categorical_crossentropy',
 ```
 
 (taken from its readme)
+
+
+http://keras.dhpit.com
