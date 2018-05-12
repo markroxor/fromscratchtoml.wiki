@@ -29,3 +29,5 @@ model.compile(loss='categorical_crossentropy',
 
 
 http://keras.dhpit.com
+
+https://github.com/dennybritz/nn-from-scratch/blob/master/nn-from-scratch.ipynb
