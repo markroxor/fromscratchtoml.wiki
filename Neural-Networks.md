@@ -32,3 +32,4 @@ http://keras.dhpit.com
 
 https://github.com/dennybritz/nn-from-scratch/blob/master/nn-from-scratch.ipynb           
 http://pages.cs.wisc.edu/~dpage/cs760/ANNs.pdf              
+https://mattmazur.com/2015/03/17/a-step-by-step-backpropagation-example/            
