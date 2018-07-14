@@ -1,5 +1,3 @@
- \begin{aligned}  P(w_1,...,w_m) = \prod_{i=1}^{m} P(w_i \mid w_1,..., w_{i-1})  \end{aligned}
-
 1. “He went to buy some chocolate” would be the probability of “chocolate” given “He went to buy some”, multiplied by the probability of “some” given “He went to buy”, and so on.
 2. Because we can predict the probability of a word given the preceding words, we are able to generate new text. It’s a generative model.
 3. Most words in our text will only appear one or two times. It's a good idea to remove these infrequent words. Having a huge vocabulary will make our model slow to train.
@@ -7,5 +5,8 @@
 5. We also want to learn which words tend start and end a sentence. To do this we prepend a special SENTENCE_START token, and append a special SENTENCE_END token to each sentence. This allows us to ask: Given that the first token is SENTENCE_START, what is the likely next word (the actual first word of the sentence)?
 
 
-
+## Backpropogation Through time
 http://willwolf.io/2016/10/18/recurrent-neural-network-gradients-and-lessons-learned-therein/
+
+## Explaination from scratch
+http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-2-implementing-a-language-model-rnn-with-python-numpy-and-theano/
