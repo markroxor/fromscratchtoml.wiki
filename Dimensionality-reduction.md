@@ -6,3 +6,6 @@ https://fenix.tecnico.ulisboa.pt/downloadFile/3779576344458/singular-value-decom
 http://web.mit.edu/be.400/www/SVD/Singular_Value_Decomposition.htm                
 https://stackoverflow.com/questions/36566844/pca-projecting-and-reconstruction-in-scikit          
 http://www.cs.otago.ac.nz/cosc453/student_tutorials/principal_components.pdf                                
+
+## PCA
+http://www.visiondummy.com/2014/05/feature-extraction-using-pca/
