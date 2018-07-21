@@ -32,4 +32,7 @@ http://keras.dhpit.com
 
 https://github.com/dennybritz/nn-from-scratch/blob/master/nn-from-scratch.ipynb           
 http://pages.cs.wisc.edu/~dpage/cs760/ANNs.pdf              
-https://mattmazur.com/2015/03/17/a-step-by-step-backpropagation-example/            
+https://mattmazur.com/2015/03/17/a-step-by-step-backpropagation-example/      
+
+## Notes   
+1. Larger batch sizes are good but taking absurdly large batch size will result in fewer weight updates. So don't be absurd.  
