@@ -27,7 +27,8 @@ model.compile(loss='categorical_crossentropy',
 
 (taken from its readme)
 
-
+## References
+[cs231n Winter Lecture 4 Neural Networks 1](https://www.youtube.com/watch?v=i94OvYb6noo)
 http://keras.dhpit.com
 
 https://github.com/dennybritz/nn-from-scratch/blob/master/nn-from-scratch.ipynb           
