@@ -29,7 +29,10 @@ model.compile(loss='categorical_crossentropy',
 
 ## References
 [cs231n Winter Lecture 4 Neural Networks 1](https://www.youtube.com/watch?v=i94OvYb6noo)
-[Yes you should understand backprop](https://medium.com/@karpathy/yes-you-should-understand-backprop-e2f06eab496b)
+
+[Yes you should understand backprop](https://medium.com/@karpathy/yes-you-should-understand-backprop-e2f06eab496b)  
+[a Hands-On Tutorial with Caffe](https://docs.google.com/presentation/d/1UeKXVgRvvxg9OUdh_UiC5G71UMscNPlvArsWER41PsU/edit#slide=id.gc2fcdcce7_216_515)  
+
 http://keras.dhpit.com
 
 https://github.com/dennybritz/nn-from-scratch/blob/master/nn-from-scratch.ipynb           
