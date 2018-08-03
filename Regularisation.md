@@ -1,0 +1,2 @@
+[Intro to regularisation in cs231n](https://youtu.be/qlLChbHhbg4?list=PLkt2uSq6rBVctENoVBg1TpCC7OQi31AlC&t=1223)  
+[Article by analyticsvidhya](https://www.analyticsvidhya.com/blog/2018/04/fundamentals-deep-learning-regularization-techniques/)  
