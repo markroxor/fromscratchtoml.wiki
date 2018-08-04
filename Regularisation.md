@@ -14,5 +14,8 @@
 - 
 
 [differences-between-l1-and-l2-as-loss-function-and-regularization](http://www.chioka.in/differences-between-l1-and-l2-as-loss-function-and-regularization/)  
+- ![](http://www.chioka.in/wp-content/uploads/2013/12/L1-vs-L2-properties-regularization.png)  
+- ![](http://www.chioka.in/wp-content/uploads/2013/12/L1-vs-L2-properties-loss-function.png)  
+- 
 [Why L1 norm for sparse models](https://stats.stackexchange.com/questions/45643/why-l1-norm-for-sparse-models/159379#159379)
 
