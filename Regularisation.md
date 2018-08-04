@@ -13,4 +13,5 @@
  - **Early stopping** - Early stopping is a kind of cross-validation strategy where we keep one part of the training set as the validation set. When we see that the performance on the validation set is getting worse, we immediately stop the training on the model.  
 - 
 
+[differences-between-l1-and-l2-as-loss-function-and-regularization](http://www.chioka.in/differences-between-l1-and-l2-as-loss-function-and-regularization/)
 
