@@ -47,5 +47,6 @@ TODO:
 https://imaddabbura.github.io/blog/machine%20learning/deep%20learning/2018/04/08/coding-neural-network-gradient-checking.html  
 http://cs231n.github.io/optimization-1/#analytic  
 https://youtu.be/i94OvYb6noo?list=PLkt2uSq6rBVctENoVBg1TpCC7OQi31AlC&t=170  
+https://github.com/Kulbear/deep-learning-coursera/blob/master/Improving%20Deep%20Neural%20Networks%20Hyperparameter%20tuning%2C%20Regularization%20and%20Optimization/Gradient%20Checking.ipynb  
 
 
