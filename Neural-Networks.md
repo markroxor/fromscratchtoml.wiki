@@ -41,3 +41,9 @@ https://mattmazur.com/2015/03/17/a-step-by-step-backpropagation-example/
 
 ## Notes   
 1. Larger batch sizes are good but taking absurdly large batch size will result in fewer weight updates. So don't be absurd.  
+
+TODO:  
+1. Gradient check -  
+https://imaddabbura.github.io/blog/machine%20learning/deep%20learning/2018/04/08/coding-neural-network-gradient-checking.html  
+http://cs231n.github.io/optimization-1/#analytic  
+
