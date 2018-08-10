@@ -1,4 +1,2 @@
-# Omega
-*An intuitive machine learning library.*
-
-https://www.pydoc.io/pypi/fromscratchtoml-0.0.1/index.html
+# Amazing blogs to follow - 
+1 . http://www.jefkine.com/
