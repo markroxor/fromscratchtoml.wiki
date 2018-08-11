@@ -1,2 +1,1 @@
-Where do they fail??     
-Effect of changing params                
+https://distill.pub/2016/misread-tsne/
