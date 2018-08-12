@@ -11,4 +11,5 @@ http://www.cs.otago.ac.nz/cosc453/student_tutorials/principal_components.pdf
 http://www.visiondummy.com/2014/05/feature-extraction-using-pca/
 
 ## T-SNE   
-[misread-tsne](https://distill.pub/2016/misread-tsne/)       
+[How to Use t-SNE Effectively](https://distill.pub/2016/misread-tsne/)       
+[An illustrated introduction to the t-SNE algorithm](https://www.oreilly.com/learning/an-illustrated-introduction-to-the-t-sne-algorithm)        
