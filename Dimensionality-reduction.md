@@ -13,3 +13,5 @@ http://www.visiondummy.com/2014/05/feature-extraction-using-pca/
 ## T-SNE   
 [How to Use t-SNE Effectively](https://distill.pub/2016/misread-tsne/)       
 [An illustrated introduction to the t-SNE algorithm](https://www.oreilly.com/learning/an-illustrated-introduction-to-the-t-sne-algorithm)        
+[Good TSNE explaination PI](https://medium.com/@layog/i-dont-understand-t-sne-part-1-50f507acd4f9)  
+[Good TSNE explaination PII](https://medium.com/@layog/i-do-not-understand-t-sne-part-2-b2f997d177e3)   
