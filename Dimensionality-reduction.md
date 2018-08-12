@@ -9,3 +9,6 @@ http://www.cs.otago.ac.nz/cosc453/student_tutorials/principal_components.pdf
 
 ## PCA
 http://www.visiondummy.com/2014/05/feature-extraction-using-pca/
+
+## T-SNE   
+[misread-tsne](https://distill.pub/2016/misread-tsne/)       
