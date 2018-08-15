@@ -4,3 +4,6 @@
 3. http://www.chioka.in/  
 4. https://blog.openai.com/tag/alec-radford/  
 5. http://karpathy.github.io/  
+6. [Andrej pet projects](https://cs.stanford.edu/people/karpathy/)    
+7. [Pyimage search](https://www.pyimagesearch.com/)    
+8. 
