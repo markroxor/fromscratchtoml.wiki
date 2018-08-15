@@ -6,7 +6,8 @@
 
 
 ## Backpropogation Through time
-http://willwolf.io/2016/10/18/recurrent-neural-network-gradients-and-lessons-learned-therein/
+[willwolf](http://willwolf.io/2016/10/18/recurrent-neural-network-gradients-and-lessons-learned-therein/)
 
 ## Explaination from scratch
-http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-2-implementing-a-language-model-rnn-with-python-numpy-and-theano/
+[wildml](http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-2-implementing-a-language-model-rnn-with-python-numpy-and-theano/)       
+[colah's blog](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)    
