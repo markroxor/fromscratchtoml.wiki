@@ -1,0 +1,1 @@
+[Attention in Neural Networks and How to Use It](http://akosiorek.github.io/ml/2017/10/14/visual-attention.html)  
