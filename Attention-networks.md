@@ -1,1 +1,2 @@
 [Attention in Neural Networks and How to Use It](http://akosiorek.github.io/ml/2017/10/14/visual-attention.html)  
+[Attention and Augmented Recurrent Neural Networks (DISTIL!)](https://distill.pub/2016/augmented-rnns/)   
