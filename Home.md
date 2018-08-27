@@ -6,4 +6,4 @@
 5. http://karpathy.github.io/  
 6. [Andrej pet projects](https://cs.stanford.edu/people/karpathy/)    
 7. [Pyimage search](https://www.pyimagesearch.com/)    
-8. 
+8. [Colah's blog](http://colah.github.io/)   
